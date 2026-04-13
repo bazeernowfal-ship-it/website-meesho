@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>online shopping site for Fashion, Electronics,Home&More | Meesho</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f9f9f9;
+        }
+
+        header {
+            background: #111;
+            color: white;
+            padding: 15px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h1 {
+            color: #ff4081;
+        }
+
+        nav a {
+            color: white;
+            margin-left: 20px;
+            text-decoration: none;
+        }
+
+        nav a:hover {
+            color: #ff4081;
+        }
+
+        .hero {
+            height: 80vh;
+            background: url('baground image fr home page .jpeg') no-repeat center/cover;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-align: center;
+        }
+
+        .hero h2 {
+            font-size: 50px;
+        }
+
+        .hero button {
+            margin-top: 20px;
+            padding: 12px 25px;
+            border: none;
+            background: #ff4081;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .hero button:hover {
+            background: #e73370;
+        }
+
+        .section {
+            padding: 50px;
+            text-align: center;
+        }
+
+        .products {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .card {
+            background: white;
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .card img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        .card h3 {
+            margin: 10px 0;
+        }
+
+        .price {
+            color: #ff4081;
+            font-weight: bold;
+        }
+
+        .card button {
+            margin-top: 10px;
+            padding: 10px;
+            width: 100%;
+            border: none;
+            background: #111;
+            color: white;
+            cursor: pointer;
+        }
+
+        .card button:hover {
+            background: #ff4081;
+        }
+
+        footer {
+            background: #111;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>MEESHO HUB</h1>
+    <nav> 
+        <a href="home.html">home</a> 
+        <a href="kurti&lehenga.html">kurti</a> 
+        <a href="pants.html">pants</a>
+        <a href="Shirts.html">shirts</a>
+        <a href="Saree.html">saree</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div>
+        <h2>Trendy Dresses Collection</h2>
+        <p>Shop the latest styles now</p>
+        
+    </div>
+</section>
+
+<section class="section">
+    <h2>Featured Dresses</h2>
+
+    <div class="products">
+        <div class="card">
+            <img src="saree 1 .jpeg"
+            <h3>Premium pink saree</h3>
+            <p class="price">$29.99</p>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="shirt 4.jpeg" 
+            <h3>party shirt printed  </h3>
+            <p class="price">$59.99</p>
+            <button>Add to Cart</button>
+        </div>
+
+        <div class="card">
+            <img src="kurti 3.jpeg" 
+            <h3>Elegant Evening Gown</h3>
+            <p class="price">$39.99</p>
+            <button>Add to Cart</button>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 FashionHub | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
